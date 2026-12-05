@@ -1,0 +1,20 @@
+{
+  "name": "tkinterdnd2",
+  "package": "tkinterdnd2",
+  "version": "1.0.0",
+  "title": "مكتبة tkinterdnd2 — مكتبة tkinterdnd2 للغة APL للغة APL",
+  "description": "مكتبة tkinterdnd2 للغة APL. كلمات عربية للغة APL تلف حزمة tkinterdnd2.",
+  "entry": "tkinterdnd2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tkinterdnd2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tkinterdnd2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tkinterdnd2"
+}
