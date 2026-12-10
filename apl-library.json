@@ -3,7 +3,7 @@
  "package": "tkinterdnd2",
  "version": "1.0.0",
  "title": "مكتبة tkinterdnd2 للغة APL",
- "description": "مكتبة tkinterdnd2 للغة APL. كلمات عربية للغة APL تلف حزمة tkinterdnd2.",
+ "description": "السحب والإفلات في واجهات Tkinter بأسماء عربية: الأهداف والبيانات.",
  "entry": "tkinterdnd2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
